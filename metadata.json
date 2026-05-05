@@ -1,0 +1,6 @@
+{
+  "name": "Архитектор Осознанности",
+  "description": "Интеллектуальный партнер для самодисциплины, духовного роста и глубокой работы.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI Chat", "Focus Timer", "Habit Tracking"]
+}
